@@ -1,0 +1,22 @@
+Add an append-only changelog to this project.
+
+- Create a CHANGELOG.md file if it does not already exist.
+- The changelog should follow an append-only principle: all fixes and changes are added, nothing is removed or rewritten.
+
+Provide an initial dated entry with today’s date that documents the introduction of the changelog itself.
+
+- Update AGENTS.md (or create it if missing) to explicitly state that all project updates must be logged in the changelog, without ever removing existing history.
+
+Ensure consistency across documentation so that future contributors understand they must append new entries for every fix or change.
+
+Output the result as a diff against the repo, showing the new CHANGELOG.md and the modifications to AGENTS.md.
+
+Validate that tests (e.g., pytest) still run successfully.
+
+Deliverables:
+
+- Diff of modified/added files (AGENTS.md, CHANGELOG.md).
+
+Summary of the change (e.g., “Introduced append-only changelog; updated agent guidelines”).
+
+Testing confirmation (✅ pytest).
